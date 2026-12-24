@@ -1,0 +1,134 @@
+{
+  "best_mates": {
+    "subtitle": "emote.emotika.best_mates",
+    "sounds": [
+      "emotika:best_mates"
+    ]
+  },
+  "boneless": {
+    "subtitle": "emote.emotika.boneless",
+    "sounds": [
+      "emotika:boneless"
+    ]
+  },
+  "clapping": {
+    "subtitle": "emote.emotika.clapping",
+    "sounds": [
+      "emotika:clapping"
+    ]
+  },
+  "crying": {
+    "subtitle": "emote.emotika.crying",
+    "sounds": [
+      "emotika:crying"
+    ]
+  },
+  "default": {
+    "subtitle": "emote.emotika.default",
+    "sounds": [
+      "emotika:default"
+    ]
+  },
+  "disco_fever": {
+    "subtitle": "emote.emotika.disco_fever",
+    "sounds": [
+      "emotika:disco_fever"
+    ]
+  },
+  "electro_shuffle": {
+    "subtitle": "emote.emotika.electro_shuffle",
+    "sounds": [
+      "emotika:electro_shuffle"
+    ]
+  },
+  "floss": {
+    "subtitle": "emote.emotika.floss",
+    "sounds": [
+      "emotika:floss"
+    ]
+  },
+  "free_flow": {
+    "subtitle": "emote.emotika.free_flow",
+    "sounds": [
+      "emotika:free_flow"
+    ]
+  },
+  "fresh": {
+    "subtitle": "emote.emotika.fresh",
+    "sounds": [
+      "emotika:fresh"
+    ]
+  },
+  "gangnam_style": {
+    "subtitle": "emote.emotika.gangnam_style",
+    "sounds": [
+      "emotika:gangnam_style"
+    ]
+  },
+  "get_funky": {
+    "subtitle": "emote.emotika.get_funky",
+    "sounds": [
+      "emotika:get_funky"
+    ]
+  },
+  "hype": {
+    "subtitle": "emote.emotika.hype",
+    "sounds": [
+      "emotika:hype"
+    ]
+  },
+  "infinite_dab": {
+    "subtitle": "emote.emotika.infinite_dab",
+    "sounds": [
+      "emotika:infinite_dab"
+    ]
+  },
+  "orange_justice": {
+    "subtitle": "emote.emotika.orange_justice",
+    "sounds": [
+      "emotika:orange_justice"
+    ]
+  },
+  "shimmer": {
+    "subtitle": "emote.emotika.shimmer",
+    "sounds": [
+      "emotika:shimmer"
+    ]
+  },
+  "skibidi": {
+    "subtitle": "emote.emotika.skibidi",
+    "sounds": [
+      "emotika:skibidi"
+    ]
+  },
+  "sneeze": {
+    "subtitle": "emote.emotika.sneeze",
+    "sounds": [
+      "emotika:sneeze"
+    ]
+  },
+  "squat_kick": {
+    "subtitle": "emote.emotika.squat_kick",
+    "sounds": [
+      "emotika:squat_kick"
+    ]
+  },
+  "star_power": {
+    "subtitle": "emote.emotika.star_power",
+    "sounds": [
+      "emotika:star_power"
+    ]
+  },
+  "take_the_l": {
+    "subtitle": "emote.emotika.take_the_l",
+    "sounds": [
+      "emotika:take_the_l"
+    ]
+  },
+  "tidy": {
+    "subtitle": "emote.emotika.tidy",
+    "sounds": [
+      "emotika:tidy"
+    ]
+  }
+}
