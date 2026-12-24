@@ -25,8 +25,14 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Build mod
-        run: |
-          chmod +x gradlew
+            - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.14'
+
+      - name: Build mod
+        run: gradle build
+        
           ./gradlew build
 
       - name: Upload mod JAR
