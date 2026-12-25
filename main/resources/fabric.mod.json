@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "emotika",
+  "version": "${version}",
+  "name": "Emotika",
+  "description": "Emotes and animations for Minecraft.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.emotika.Emotika"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
