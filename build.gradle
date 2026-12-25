@@ -17,7 +17,7 @@ sourceSets {
             srcDirs = ['main/resources']
         }
     }
-    
+}
 
 loom {
     splitEnvironmentSourceSets()
@@ -72,11 +72,8 @@ publishing {
         }
     }
 
-         resources {
-            srcDirs = ['main/resources']
-        }
+    repositories {
     }
 }
 
-loom {
 
