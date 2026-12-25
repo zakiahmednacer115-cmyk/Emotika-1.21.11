@@ -17,15 +17,7 @@ sourceSets {
             srcDirs = ['main/resources']
         }
     }
-    client {
-        java {
-            srcDirs = ['main/client']
-        }
-        resources {
-            srcDirs = ['main/clientResources']
-        }
-    }
-}
+    
 
 loom {
     splitEnvironmentSourceSets()
@@ -80,7 +72,11 @@ publishing {
         }
     }
 
-    repositories {
+         resources {
+            srcDirs = ['main/resources']
+        }
     }
 }
+
+loom {
 
